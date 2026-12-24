@@ -1,0 +1,6 @@
+axis,singular_value,variance_pct,top_pos_terms,top_neg_terms
+LSA_1,4.6427,9.75,"ai (+0.54), bubble (+0.49), memory (+0.26), dram (+0.17), micron (+0.17), burst (+0.16), price (+0.16), chip (+0.15)","banned (+0.00), critical (+0.00), platform (+0.00), update (+0.00), supercomputer (+0.00), jupiter (+0.00), genoa (+0.00), regard (+0.00)"
+LSA_2,2.6354,3.14,"memory (+0.33), micron (+0.26), ddr5 (+0.21), dram (+0.21), chip (+0.20), sk_hynix (+0.14), samsung (+0.13), hbm (+0.10)","bubble (-0.43), ai (-0.32), burst (-0.17), dot (-0.05), fear (-0.05), grow (-0.05), pop (-0.04), worse (-0.04)"
+LSA_3,1.7999,1.47,"ddr5 (+0.37), amd (+0.25), cpu (+0.19), core (+0.19), intel (+0.19), xeon (+0.17), hbm (+0.14), max (+0.14)","micron (-0.22), dram (-0.18), chip (-0.18), china (-0.11), fab (-0.10), sk_hynix (-0.10), break (-0.07), shortage (-0.06)"
+LSA_4,1.7949,1.46,"micron (+0.31), hbm3e (+0.16), china (+0.13), burst (+0.12), bubble (+0.11), 3d (+0.10), nvidia (+0.10), gddr7 (+0.10)","price (-0.41), ram (-0.31), shortage (-0.23), memory (-0.16), apple (-0.12), due (-0.10), crisis (-0.09), year (-0.09)"
+LSA_5,1.7407,1.37,"dram (+0.53), ddr5 (+0.21), computer (+0.15), pcie (+0.11), core (+0.11), amd (+0.10), going (+0.09), explor (+0.09)","sk_hynix (-0.17), memory (-0.16), chip (-0.15), layer (-0.15), hbm3e (-0.13), hbm (-0.13), china (-0.12), production (-0.11)"
